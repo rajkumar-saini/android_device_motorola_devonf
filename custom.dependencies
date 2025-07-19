@@ -20,6 +20,11 @@
     "branch": "seventeen"
   },
   {
+    "repository": "devonf-sources/android_packages_apps_DisplayFeatures",
+    "target_path": "packages/apps/DisplayFeatures",
+    "branch": "seventeen"
+  },
+  {
     "repository": "devonf-sources/android_hardware_mediatek",
     "target_path": "hardware/mediatek",
     "branch": "seventeen"
