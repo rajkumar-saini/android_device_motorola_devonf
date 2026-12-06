@@ -5,6 +5,11 @@
     "branch": "seventeen"
   },
   {
+    "repository": "devonf-sources/android_device_motorola_devonf-motcamera",
+    "target_path": "device/motorola/devonf-motcamera",
+    "branch": "seventeen"
+  },
+  {
     "repository": "devonf-sources/proprietary_vendor_motorola_devonf",
     "target_path": "vendor/motorola/devonf",
     "branch": "seventeen"

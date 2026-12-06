@@ -102,9 +102,6 @@ PRODUCT_PACKAGES += \
 
 $(call soong_config_set,libcameraservice,ext_lib,//$(DEVICE_PATH):libcameraservice_extension.devonf)
 
-# Dex-pre-opt exclusions
-$(call add-product-dex-preopt-module-config,MotoSignatureApp,disable)
-
 # Display
 PRODUCT_PACKAGES += \
     libhwc2on1adapter \
@@ -210,6 +207,9 @@ PRODUCT_COPY_FILES += \
 # Memtrack
 PRODUCT_PACKAGES += \
     android.hardware.memtrack-service.mediatek
+
+# MotCamera
+$(call inherit-product, device/motorola/devonf-motcamera/device.mk)
 
 # MotoActions
 PRODUCT_PACKAGES += \
@@ -399,7 +399,6 @@ PRODUCT_COPY_FILES += \
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/motorola/devonf/devonf-vendor.mk)
-$(call inherit-product, vendor/motorola/devonf-motcamera/devonf-motcamera-vendor.mk)
 
 # Call the BCR setup
 $(call inherit-product-if-exists, vendor/bcr/bcr.mk)

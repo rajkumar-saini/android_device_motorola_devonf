@@ -90,6 +90,9 @@ BOARD_VENDOR_RAMDISK_KERNEL_MODULES := $(sort $(BOARD_VENDOR_RAMDISK_KERNEL_MODU
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/modules/modules.load.vendor_dlkm))
 BOARD_VENDOR_KERNEL_MODULES := $(wildcard $(KERNEL_PATH)/modules/vendor_dlkm/*.ko)
 
+# MotCamera
+include device/motorola/devonf-motcamera/BoardConfig.mk
+
 # Partitions
 AB_OTA_PARTITIONS += \
     boot \
@@ -192,7 +195,6 @@ BOARD_AVB_VENDOR_DLKM_ADD_HASHTREE_FOOTER_ARGS += --hash_algorithm sha256
 
 # Inherit the proprietary files
 include vendor/motorola/devonf/BoardConfigVendor.mk
-include vendor/motorola/devonf-motcamera/BoardConfigVendor.mk
 
 # Wifi
 BOARD_WLAN_DEVICE := MediaTek
