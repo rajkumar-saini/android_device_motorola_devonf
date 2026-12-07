@@ -90,6 +90,15 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libutils.so', 'libutils-v32.so')
         .replace_needed('libalsautils.so', 'libalsautils-v31.so')
         .replace_needed('libtinyxml2.so', 'libtinyxml2-legacy.so'),
+        (
+        'vendor/lib64/libdlbdsservice.so',
+        'vendor/lib64/libcodec2_soft_ddpdec.so',
+        'vendor/lib64/soundfx/libswdap.so',
+        'vendor/lib64/soundfx/libdlbvol.so',
+        'vendor/lib64/libcodec2_soft_ac4dec.so',
+        'vendor/bin/hw/vendor.dolby.hardware.dms@2.0-service'
+    ): blob_fixup()
+        .add_needed('libstagefright_foundation-v33.so'),
     (
         'vendor/lib/libcodec2_mtk_vdec.so',
         'vendor/lib/libcodec2_mtk_venc.so',

@@ -63,6 +63,7 @@ PRODUCT_PACKAGES += \
     audioclient-types-aidl-cpp.vendor
 
 PRODUCT_PACKAGES += \
+    LunarisDolby \
     MtkInCallService
 
 PRODUCT_COPY_FILES += \
@@ -110,6 +111,10 @@ PRODUCT_PACKAGES += \
 # DRM
 PRODUCT_PACKAGES += \
     com.android.hardware.drm.clearkey
+
+# DSP Volume Synchronizer
+PRODUCT_PACKAGES += \
+    DSPVolumeSynchronizer
 
 # Dynamic Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
