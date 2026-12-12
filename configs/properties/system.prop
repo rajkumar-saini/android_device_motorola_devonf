@@ -69,3 +69,5 @@ ro.sys.usb.storage.type=mtp
 
 # Zygote
 zygote.critical_window.minute=10
+
+ro.lunaris.maintainer=DarkDevil
