@@ -1,15 +1,9 @@
 ktd3136_bl.ko
 ocp2138.ko
-mkp.ko
 bootprof.ko
 sc8551_mmi.ko
 dbgtop-drm.ko
-mrdump.ko
 mtk_disp_notify.ko
-aee_aed.ko
-aee_hangdet.ko
-monitor_hang.ko
-mtk_printk_ctrl.ko
 log_store.ko
 nvmem_mtk-devinfo.ko
 mtk_wdt.ko
@@ -66,13 +60,11 @@ mtk_panel_ext.ko
 dsi-panel-mot-tianma-nt36672c-649-fhdp-dphy-vdo-120hz.ko
 dsi-panel-mot-dummy-vdo-60hz.ko
 mediatek-drm.ko
-aee_rs.ko
 mmprofile.ko
 mtk-uart-apdma.ko
 8250_mtk.ko
 phy-generic.ko
 phy-mtk-tphy.ko
-musb_boost.ko
 musb_hdrc.ko
 musb_main.ko
 mtk-spmi-pmic-adc.ko
@@ -86,8 +78,6 @@ rpmb.ko
 rpmb-mtk.ko
 ufs-mediatek-mod.ko
 ufs-mediatek-dbg.ko
-blocktag.ko
-pidmap.ko
 mtk-pmic-keys.ko
 mtk-kpd.ko
 regulator-vibrator.ko
@@ -98,7 +88,6 @@ mtk_dcm.ko
 spi-mt65xx.ko
 mt6375.ko
 extdev_io_class.ko
-mt6685-core.ko
 rt5133-regulator.ko
 rt6160-regulator.ko
 mt6685-core.ko
@@ -144,7 +133,6 @@ pmic_lbat_service.ko
 reset-ti-syscon.ko
 mtk_slbc.ko
 vcp_status.ko
-meta.ko
 mtk_sync.ko
 emi.ko
 emi-mpu.ko
@@ -158,7 +146,6 @@ mtk-mbox-mailbox.ko
 tinysys-scmi.ko
 mtk-mminfra-debug.ko
 mtk-mminfra-imax.ko
-irq-dbg.ko
 camera_ldo.ko
 cache-parity.ko
 mtk-socinfo.ko
