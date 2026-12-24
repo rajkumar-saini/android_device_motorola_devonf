@@ -22,7 +22,6 @@ import android.content.Context;
 import android.content.Intent;
 import android.os.UserHandle;
 import android.util.Log;
-import org.lineageos.settings.device.actions.TapGestureSettings;
 
 public class BootCompletedReceiver extends BroadcastReceiver {
     private static final String TAG = "MotoActions";
@@ -30,7 +29,6 @@ public class BootCompletedReceiver extends BroadcastReceiver {
     @Override
     public void onReceive(final Context context, Intent intent) {
         Log.i(TAG, "Booting");
-        TapGestureSettings.MainSettingsFragment.restoreTapGestureStates(context);
         context.startServiceAsUser(new Intent(context, MotoActionsService.class),
                 UserHandle.CURRENT);
     }
