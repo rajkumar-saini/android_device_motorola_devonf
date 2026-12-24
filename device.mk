@@ -363,6 +363,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/mediatek/libion_mtk \
     hardware/mediatek/libmtkperf_client \
     hardware/mediatek/wlan/wifi_hal \
+    hardware/motorola \
     $(DEVICE_PATH)
 
 # Spatial Audio: optimize spatializer effect
